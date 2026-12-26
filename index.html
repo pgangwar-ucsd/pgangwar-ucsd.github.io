@@ -154,9 +154,9 @@
 
         <p>During my PhD, I have designed scalable, parallel algorithms for analyzing massive genomic datasets,
           enabling new capabilities in public health surveillance and vaccine design.
-          My tools <a href="#projects">WEPP</a> and <a href="#projects">metaWEPP</a> bring genome-level precision to
+          My tools <a href="#wepp">WEPP</a> and <a href="#metawepp">metaWEPP</a> bring genome-level precision to
           pathogen detection in low-cost wastewater surveillance and in clinical samples from patients, enabling early warning
-          of emerging pathogen variants and guiding targeted therapies, respectively. Moving from detection to prevention, I developed <a href="#projects">VaccineScout</a>, which combines genomic surveillance data with ML models to recommend vaccine formulations for pathogens like SARS-CoV-2.</p>
+          of emerging pathogen variants and guiding targeted therapies, respectively. Moving from detection to prevention, I developed <a href="#vaccinescout">VaccineScout</a>, which combines genomic surveillance data with ML models to recommend vaccine formulations for pathogens like SARS-CoV-2.</p>
 
           <p>My technical foundation lies in full-stack hardware and software optimization. I have developed <strong>ML accelerators</strong> through <strong>hardware/software co-design</strong>, improved GPU utilization with <strong>optimized tiling and partitioning</strong>, leveraged <strong>processing-near-memory</strong> to reduce data movement in memory-bound workloads, and designed <strong>parallel algorithms</strong> for large-scale genomic data analysis. Together, these experiences have given me deep expertise in performance optimization across the computing stack.</p>
         <p><strong><a href="https://pgangwar-ucsd.github.io/files/Pranav_Gangwar_UCSanDiego_Resume.pdf">Link to Resume</a></strong></p>
@@ -180,7 +180,7 @@
     <div class="row">
       <div class="col-xs-12">
         <div class="text-container" itemprop="description">
-          <h3 id="about">WEPP: Wastewater-Based Epidemiology using Phylogenetic Placements</h3>
+          <h3 id="wepp">WEPP: Wastewater-Based Epidemiology using Phylogenetic Placements</h3>
           <p> Wastewater contains a treasure trove of public health information, including genetic traces of viruses and bacteria circulating in a community. However, this data is highly complex — more like a puzzle with millions of mixed-up pieces. WEPP is a powerful tool designed to solve this puzzle far more effectively than existing methods.</p>
           <p> WEPP analyzes small fragments of genetic material (sequencing reads) from wastewater and accurately places them onto a pathogen’s “family tree,” known as a phylogenetic tree. By doing so, WEPP identifies the specific nodes in the tree, corresponding to unique genome sequences, from which these fragments most likely originated. This higher resolution allows public health officials to not only determine which pathogen variants are present in a community, but also to identify emerging strains before they receive an official designation. Such early detection is critical for monitoring outbreaks and enabling timely, effective public health responses.</p>
           <p>
@@ -196,7 +196,7 @@
     <div class="row">
       <div class="col-xs-12">
         <div class="text-container" itemprop="description">
-          <h3 id="about">metaWEPP: Improving the Resolution of Metagenomic Analysis using WEPP</h3>
+          <h3 id="metawepp">metaWEPP: Improving the Resolution of Metagenomic Analysis using WEPP</h3>
           <p>While WEPP is designed to detect specific pathogens in wastewater, metaWEPP extends this approach to complex environmental samples—such as soil, water, air, and bodily fluids like cell-free DNA—that contain genetic material from many different organisms. Rather than a single puzzle, these samples resemble thousands of puzzles mixed together.</p>
           <p>metaWEPP efficiently untangles this complexity by first identifying which organism each genetic fragment belongs to, and then applying WEPP to identify the specific genome variants for each organism. This enables a detailed view of the microbial composition of a sample, supporting applications ranging from clinical diagnostics to environmental and ecological monitoring.</p>
           <p>
@@ -210,7 +210,7 @@
     <div class="row">
       <div class="col-xs-12">
         <div class="text-container" itemprop="description">
-          <h3 id="about">VaccineScout: Guiding the Composition of SARS-CoV-2 Vaccine Updates</h3>
+          <h3 id="vaccinescout">VaccineScout: Guiding the Composition of SARS-CoV-2 Vaccine Updates</h3>
           <p>SARS-CoV-2 keeps evolving, making it necessary to periodically update COVID-19 vaccines to protect against newly emerging variants.  However, choosing which variants to include in the vaccine is challenging because many variants circulate at the same time, and their prevalence changes over time. Another important question is whether a vaccine should include a single variant or combine multiple variants to provide broader protection.</p>
 
           <p>VaccineScout helps guide these decisions using recently collected SARS-CoV-2 genomes from around the world and machine learning models. It predicts which variants are likely to become dominant in the coming months and selects the best candidates for the next vaccine. It also determines how many variants to include to provide the best protection without adding unnecessary variants.</p>
